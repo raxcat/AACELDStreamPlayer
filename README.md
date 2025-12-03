@@ -243,6 +243,7 @@ AACELDPlayer/
 │   ├── AACELDStreamPlayer.swift       # Main implementation
 │   └── Assets.xcassets/
 ├── AACELDPlayer.xcodeproj/
+├── LICENSE                            # MIT License
 ├── README.md                          # English documentation
 └── README-zhTW.md                     # Traditional Chinese documentation
 ```
@@ -292,7 +293,7 @@ Input data callback function for AudioConverter
 
 ## License
 
-This project is for personal learning and development purposes.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Author
 

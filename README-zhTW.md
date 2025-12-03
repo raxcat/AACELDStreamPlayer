@@ -241,6 +241,7 @@ AACELDPlayer/
 │   ├── AACELDStreamPlayer.swift       # 主要實作
 │   └── Assets.xcassets/
 ├── AACELDPlayer.xcodeproj/
+├── LICENSE                            # MIT License 授權文件
 ├── README.md                          # 英文版說明文件
 └── README-zhTW.md                     # 繁體中文版說明文件
 ```
@@ -290,7 +291,7 @@ AudioConverter 的輸入數據回調函式
 
 ## 授權
 
-此專案為個人學習與開發用途。
+此專案採用 MIT License 授權 - 詳見 [LICENSE](LICENSE) 文件。
 
 ## 作者
 
