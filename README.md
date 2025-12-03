@@ -2,6 +2,8 @@
 
 A macOS application for decoding AAC-ELD audio streams and converting them to PCM format.
 
+**Note**: This application can also be used on iOS platforms. Please test it yourself for iOS compatibility.
+
 > [繁體中文版](README-zhTW.md)
 
 ## Overview
@@ -281,9 +283,15 @@ Input data callback function for AudioConverter
 
 ## System Requirements
 
+### macOS
 - macOS 10.15 or later
 - Xcode 14.0 or later
 - Swift 5.5 or later
+
+### iOS (experimental)
+- iOS 13.0 or later
+- Core functionality should work, but UI may need adjustments
+- Please test thoroughly before production use
 
 ## References
 
